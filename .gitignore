@@ -22,6 +22,15 @@ output-metadata.json
 misc.xml
 deploymentTargetDropDown.xml
 render.experimental.xml
+.kotlin/
+
+# macOS / local editor artifacts
+.DS_Store
+*.swp
+*.swo
+
+# Cursor local workspace data
+.cursor/
 
 # Keystore files
 *.jks
